@@ -18,7 +18,7 @@
 > Depois da S02, o app é construído por Vite (`npm run build` → `dist/`). O 3D (`src/3d/app3d.js` + three) e o modelo de 4 MB carregam logo na abertura, junto com a jornada. Existe `.github/workflows/ci.yml` só com o job `guardrails` (S01) e `sync-wiki.yml`. O projeto já está importado na Vercel (preset Vite).
 >
 > ### Objetivo
-> O app atual no ar em `https://<nome>.vercel.app`, **instalável no celular**, abrindo rápido (3D só quando precisa), com preview por PR e CI completo.
+> O app atual no ar em `[https://<nome>.vercel.app](https://gym-app-pied-five.vercel.app/)`, **instalável no celular**, abrindo rápido (3D só quando precisa), com preview por PR e CI completo.
 >
 > ### Escopo
 > 1. **`vercel.json`**: `buildCommand`, `outputDirectory: dist`, headers: `/assets/*` e `/modelos/*` com `Cache-Control: public, max-age=31536000, immutable` (o modelo tem a versão no nome); `index.html` e o service worker com `no-cache`; segurança: `X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy` (`camera=()` etc.) e uma **CSP** que funcione com o tema inline (hash do script), Google Fonts e `connect-src 'self' https://*.supabase.co`. Teste no preview e registre a CSP final em `Arquitetura.md` §6.
