@@ -15,7 +15,7 @@ O que **só você** pode fazer, porque envolve criar contas, aceitar termos e gu
 1. vercel.com → **Sign up** com a conta do GitHub (plano **Hobby**, gratuito, uso não comercial).
 2. **Add New → Project** → importe **GymApp** → *Framework Preset*: **Vite** → **Deploy** (o primeiro deploy pode falhar antes da S03; tudo bem).
 3. **Settings → Git**: deixe ligados os *Preview Deployments* (cada PR ganha um link para testar no celular).
-4. Anote o endereço (`https://gym-app-pied-five.vercel.app/`) e responda a pergunta P2 do roadmap.
+4. Anote o endereço (`https://<nome>.vercel.app`) e responda a pergunta P2 do roadmap.
 
 ## P3 — Supabase (antes da S04)
 
